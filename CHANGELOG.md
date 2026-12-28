@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — 28 December 2026
+
+- Added a concise purchase evidence checklist covering authority, order, payment, retries, delivery, refunds and recovery.
+- Linked the checklist from the starting paths, payment example, Connect walkthrough and agent task map.
+- Retained product preview links and the PURCHASE/SUPPORT distinction.
+
+Documentation only; no checker or purchasing behaviour changed.
+
 ## 0.2.0 — 28 December 2026
 
 - Added a five-checker selection table and machine-readable product routes.

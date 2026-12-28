@@ -20,7 +20,8 @@
       "sample": "examples/payment-fulfilment.json",
       "guide_id": "autonomous-payment-transaction-integrity",
       "guide_url": "https://varexis.tech/index-guides/autonomous-payment-transaction-integrity",
-      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json",
+      "checklist": "PURCHASE-CHECKLIST.md"
     },
     {
       "id": "data-exit",
