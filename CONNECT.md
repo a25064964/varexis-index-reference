@@ -4,11 +4,11 @@ Connect distinguishes purchase evidence from supporting evidence. Its [canonical
 
 | Product | Role |
 | --- | --- |
-| Payment & Fulfilment | CONNECT 1 PURCHASE |
-| Transaction Integrity | CONNECT 1 PURCHASE |
-| Tool Admission | CONNECT 1 SUPPORT |
-| Audit Coverage | CONNECT 1 SUPPORT |
-| Data Exit | Not currently listed as compatible |
+| [Payment & Fulfilment](https://varexis.tech/index-access?route=agentic_pack_payment_fulfilment_v1) | CONNECT 1 PURCHASE |
+| [Transaction Integrity](https://varexis.tech/index-access?route=agentic_pack_transaction_integrity_v1) | CONNECT 1 PURCHASE |
+| [Tool Admission](https://varexis.tech/index-access?route=agentic_pack_tool_admission_v1) | CONNECT 1 SUPPORT |
+| [Audit Coverage](https://varexis.tech/index-access?route=agentic_pack_audit_coverage_v1) | CONNECT 1 SUPPORT |
+| [Data Exit](https://varexis.tech/index-access?route=agentic_pack_data_exit_v1) | Not currently listed as compatible |
 
 Support reports cannot establish a payment link. Matching filenames alone do not establish that records describe the same purchase.
 
@@ -28,3 +28,7 @@ Open [the public synthetic examples](examples/payment-fulfilment.json) locally i
 ## Optional catalogue access
 
 The [compatibility snapshot](compatibility.json) is dated teaching metadata. You may inspect the live catalogue when you choose; no background refresh, account requirement or telemetry is added by this reference. A cached catalogue is not proof of current availability or entitlement.
+
+## Continue from the sample
+
+Read the [payment decision guide](https://varexis.tech/index-guides/autonomous-payment-transaction-integrity) for the evidence questions behind the example. Agents can use [MCP setup](MCP.md) and the [task map](task-map.json) to reach the existing guide contracts. For another problem, return to [the reference starting paths](README.md#choose-a-starting-path).

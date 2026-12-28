@@ -1,0 +1,68 @@
+{
+  "schema": "varexis-reference-task-map/1",
+  "updated_on": "2026-12-28",
+  "purpose": "Navigation to existing published guides and public examples; not a tool contract, coverage expansion or suitability verdict.",
+  "repository": "https://github.com/a25064964/varexis-index-reference",
+  "mcp_setup": "MCP.md",
+  "tasks": [
+    {
+      "id": "tool-authority",
+      "question": "Does the requested tool action fit the declared authority?",
+      "guide_id": "agent-authority-tool-trust",
+      "guide_url": "https://varexis.tech/index-guides/agent-authority-tool-trust",
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+    },
+    {
+      "id": "payment-and-fulfilment",
+      "question": "Do payment and delivery records describe the same purchase?",
+      "article": "https://varexis.tech/assurance-notes/payment-confirmation-is-not-fulfilment",
+      "reference_article": "notes/payment-confirmation-is-not-fulfilment.md",
+      "sample": "examples/payment-fulfilment.json",
+      "guide_id": "autonomous-payment-transaction-integrity",
+      "guide_url": "https://varexis.tech/index-guides/autonomous-payment-transaction-integrity",
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+    },
+    {
+      "id": "data-exit",
+      "question": "What evidence is missing from a deletion or exit claim?",
+      "guide_id": "data-exit-audit-evidence",
+      "guide_url": "https://varexis.tech/index-guides/data-exit-audit-evidence",
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+    },
+    {
+      "id": "workflow-recovery",
+      "question": "Can a workflow outcome be reconstructed after retries?",
+      "guide_id": "workflow-completion-recovery",
+      "guide_url": "https://varexis.tech/index-guides/workflow-completion-recovery",
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+    },
+    {
+      "id": "artifact-acceptance",
+      "question": "Can a received artifact be accepted on the supplied evidence?",
+      "guide_id": "software-artifact-acceptance",
+      "guide_url": "https://varexis.tech/index-guides/software-artifact-acceptance",
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+    }
+  ],
+  "connect": {
+    "walkthrough": "CONNECT.md",
+    "compatibility_snapshot": "compatibility.json",
+    "authoritative_catalogue": "https://varexis.tech/connect/catalogue.json",
+    "boundary": "Purchase and support roles are distinct. Support evidence cannot establish a payment link. Data Exit is not listed as Connect compatible."
+  },
+  "commercial": {
+    "products": "https://varexis.tech/index-packs",
+    "prices": "https://varexis.tech/varexis-tech-pricing.json",
+    "purchase_and_recovery": "https://varexis.tech/index-access",
+    "boundary": "Public MCP cannot purchase. Exact quote and owner spending authority are required in the separate purchase flow.",
+    "product_routes": "products.json",
+    "agent_purchase_contract": "https://varexis.tech/varexis-index/agent-payments.json"
+  },
+  "agent_instructions": [
+    "Select a guide using its question and scope; read its current limitations.",
+    "Retrieve exact endpoint, tool and arguments from the canonical guide manifest.",
+    "Keep the primary, catalogue and guidance endpoints distinct.",
+    "Do not send credentials or private customer declarations to public tools.",
+    "No match does not establish safety; documentation does not grant authority to act."
+  ]
+}

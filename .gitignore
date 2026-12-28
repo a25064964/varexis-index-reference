@@ -1,0 +1,13 @@
+# Local credentials, customer inputs and generated archives
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+/dist/
+/private/
+/internal/
+/distribution/
+__pycache__/

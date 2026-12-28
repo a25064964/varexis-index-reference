@@ -37,4 +37,8 @@ For example 1, 48,000 + 48,000 = 96,000, and 96,000 - 48,000 = 48,000. For examp
 
 [Connect compatibility](../CONNECT.md) keeps purchase evidence and supporting evidence distinguishable. Payment & Fulfilment and Transaction Integrity have the PURCHASE role; Tool Admission and Audit Coverage have the SUPPORT role. A support report may illuminate a missing authority or audit record, but cannot establish the payment link itself.
 
-Start with the existing [payment decision guide](https://varexis.tech/index-guides/autonomous-payment-transaction-integrity). The optional [Payment & Fulfilment product preview](https://varexis.tech/varexis-index/payment-fulfilment.json) explains what licensed local execution adds. Read [current prices](https://varexis.tech/varexis-tech-pricing.json) and the licence before purchase. The free examples remain useful without buying a checker.
+Start with the existing [payment decision guide](https://varexis.tech/index-guides/autonomous-payment-transaction-integrity). The optional [Payment & Fulfilment product preview](https://varexis.tech/varexis-index/payment-fulfilment.json) explains what licensed local execution adds. [Preview or buy the local checker](https://varexis.tech/index-access?route=agentic_pack_payment_fulfilment_v1). Read [current prices](https://varexis.tech/varexis-tech-pricing.json) and the licence before purchase. The free examples remain useful without buying a checker.
+
+## Continue the review
+
+Read this note [on the VAREXIS website](https://varexis.tech/assurance-notes/payment-confirmation-is-not-fulfilment), follow [the local Connect walkthrough](../CONNECT.md), or choose another problem from [the reference guide index](../README.md#start-with-a-problem). Agents should use the [task map](../task-map.json) and [MCP setup](../MCP.md) to locate exact published contracts.

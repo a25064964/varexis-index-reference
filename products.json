@@ -1,0 +1,56 @@
+{
+  "schema": "varexis-reference-products/1",
+  "checked_on": "2026-12-28",
+  "purpose": "Navigation to five separately licensed local checkers. Product previews, current availability, licence terms and the final quote govern.",
+  "products": [
+    {
+      "service_id": "payment_fulfilment",
+      "name": "Payment & Fulfilment",
+      "question": "Do the order, payments, refunds and delivered result agree?",
+      "connect_role": "purchase",
+      "route_id": "agentic_pack_payment_fulfilment_v1",
+      "preview_and_purchase_url": "https://varexis.tech/index-access?route=agentic_pack_payment_fulfilment_v1"
+    },
+    {
+      "service_id": "transaction_integrity",
+      "name": "Transaction Integrity",
+      "question": "Do transaction and retry records contain conflicting references or outcomes?",
+      "connect_role": "purchase",
+      "route_id": "agentic_pack_transaction_integrity_v1",
+      "preview_and_purchase_url": "https://varexis.tech/index-access?route=agentic_pack_transaction_integrity_v1"
+    },
+    {
+      "service_id": "tool_admission",
+      "name": "Tool Admission",
+      "question": "Does a proposed tool action fit the supplied permission and authority records?",
+      "connect_role": "support",
+      "route_id": "agentic_pack_tool_admission_v1",
+      "preview_and_purchase_url": "https://varexis.tech/index-access?route=agentic_pack_tool_admission_v1"
+    },
+    {
+      "service_id": "audit_coverage",
+      "name": "Audit Coverage",
+      "question": "Are the records sufficient to reconstruct the declared agent action?",
+      "connect_role": "support",
+      "route_id": "agentic_pack_audit_coverage_v1",
+      "preview_and_purchase_url": "https://varexis.tech/index-access?route=agentic_pack_audit_coverage_v1"
+    },
+    {
+      "service_id": "data_exit",
+      "name": "Data Exit",
+      "question": "Do the supplied export, retention and deletion declarations agree?",
+      "connect_role": null,
+      "route_id": "agentic_pack_data_exit_v1",
+      "preview_and_purchase_url": "https://varexis.tech/index-access?route=agentic_pack_data_exit_v1"
+    }
+  ],
+  "canonical_prices": "https://varexis.tech/varexis-tech-pricing.json",
+  "availability": "https://varexis.tech/api/index/capabilities",
+  "connect_catalogue": "https://varexis.tech/connect/catalogue.json",
+  "agent_purchase_contract": "https://varexis.tech/varexis-index/agent-payments.json",
+  "limitations": [
+    "Checks assess supported supplied declarations; they do not establish live system safety or enforce actions.",
+    "Connect support evidence cannot establish a payment link.",
+    "Public MCP discovery does not execute purchases; owner authority and the separate purchase contract are required."
+  ]
+}
