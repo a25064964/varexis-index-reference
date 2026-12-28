@@ -1,0 +1,37 @@
+{
+  "schema": "varexis-reference-compatibility/1",
+  "checked_on": "2026-12-28",
+  "source": "https://varexis.tech/connect/catalogue.json",
+  "format": "varexis-connect/1",
+  "scope": "Local declaration comparison only. Purchase scope must be confirmed. Support reports cannot establish a payment link.",
+  "products": [
+    {
+      "id": "payment_fulfilment",
+      "role": "purchase",
+      "release": "1.0.0",
+      "route_id": "agentic_pack_payment_fulfilment_v1"
+    },
+    {
+      "id": "transaction_integrity",
+      "role": "purchase",
+      "release": "1.0.0",
+      "route_id": "agentic_pack_transaction_integrity_v1"
+    },
+    {
+      "id": "tool_admission",
+      "role": "support",
+      "release": "1.0.0",
+      "route_id": "agentic_pack_tool_admission_v1"
+    },
+    {
+      "id": "audit_coverage",
+      "role": "support",
+      "release": "1.0.0",
+      "route_id": "agentic_pack_audit_coverage_v1"
+    }
+  ],
+  "not_listed": [
+    "data_exit"
+  ],
+  "prices": "https://varexis.tech/varexis-tech-pricing.json"
+}

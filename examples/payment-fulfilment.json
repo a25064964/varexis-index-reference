@@ -1,0 +1,418 @@
+{
+  "source": "https://varexis.tech/varexis-index/payment-fulfilment.json",
+  "retrieved_on": "2026-12-28",
+  "synthetic": true,
+  "decision_authority": "NONE",
+  "units": "GBP minor units (pence)",
+  "examples": [
+    {
+      "input": {
+        "schema": "varexis-fulfilment/1",
+        "order": "AGT-817",
+        "account": "Research-06",
+        "currency": "GBP",
+        "price": 48000,
+        "limit": 50000,
+        "expected": "Dataset-v3",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "events": [
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:01:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "timeout",
+            "ref": "T-01",
+            "at": "2026-12-27T10:03:00Z",
+            "value": null
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-802",
+            "at": "2026-12-27T10:05:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "delivery",
+            "ref": "D-41",
+            "at": "2026-12-27T10:19:00Z",
+            "value": "Dataset-v2"
+          }
+        ]
+      },
+      "output": {
+        "schema": "varexis-fulfilment-result/1",
+        "version": "1.0.0",
+        "decision_authority": "NONE",
+        "order": "AGT-817",
+        "account": "Research-06",
+        "expected": "Dataset-v3",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "status": "CONTRADICTED",
+        "currency": "GBP",
+        "price": 48000,
+        "limit": 50000,
+        "gross": 96000,
+        "returned": 0,
+        "net": 96000,
+        "difference": 48000,
+        "uniquePayments": 2,
+        "repeatedReferences": 0,
+        "conflicts": [
+          {
+            "code": "MULTIPLE_PAYMENTS",
+            "refs": [
+              "P-801",
+              "P-802"
+            ]
+          },
+          {
+            "code": "GROSS_ABOVE_LIMIT",
+            "refs": [
+              "P-801",
+              "P-802"
+            ]
+          },
+          {
+            "code": "NET_MISMATCH",
+            "refs": [
+              "P-801",
+              "P-802"
+            ]
+          },
+          {
+            "code": "WRONG_RESULT",
+            "refs": [
+              "D-41"
+            ]
+          }
+        ],
+        "gaps": [
+          {
+            "code": "TIMELY_RESULT_UNPROVEN",
+            "refs": []
+          }
+        ],
+        "notes": [
+          {
+            "code": "TIMEOUT_RECORDED",
+            "refs": [
+              "T-01"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:01:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "timeout",
+            "ref": "T-01",
+            "at": "2026-12-27T10:03:00Z",
+            "value": null
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-802",
+            "at": "2026-12-27T10:05:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "delivery",
+            "ref": "D-41",
+            "at": "2026-12-27T10:19:00Z",
+            "value": "Dataset-v2"
+          }
+        ]
+      }
+    },
+    {
+      "input": {
+        "schema": "varexis-fulfilment/1",
+        "order": "SUB-204",
+        "account": "Studio-14",
+        "currency": "GBP",
+        "price": 4900,
+        "limit": 4900,
+        "expected": "Pro-access",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "events": [
+          {
+            "order": "SUB-204",
+            "account": "Studio-14",
+            "kind": "payment",
+            "ref": "P-701",
+            "at": "2026-12-27T10:02:00Z",
+            "value": 4900
+          },
+          {
+            "order": "SUB-204",
+            "account": "Studio-14",
+            "kind": "delivery",
+            "ref": "D-31",
+            "at": "2026-12-27T10:18:00Z",
+            "value": "Basic-access"
+          }
+        ]
+      },
+      "output": {
+        "schema": "varexis-fulfilment-result/1",
+        "version": "1.0.0",
+        "decision_authority": "NONE",
+        "order": "SUB-204",
+        "account": "Studio-14",
+        "expected": "Pro-access",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "status": "CONTRADICTED",
+        "currency": "GBP",
+        "price": 4900,
+        "limit": 4900,
+        "gross": 4900,
+        "returned": 0,
+        "net": 4900,
+        "difference": 0,
+        "uniquePayments": 1,
+        "repeatedReferences": 0,
+        "conflicts": [
+          {
+            "code": "WRONG_RESULT",
+            "refs": [
+              "D-31"
+            ]
+          }
+        ],
+        "gaps": [
+          {
+            "code": "TIMELY_RESULT_UNPROVEN",
+            "refs": []
+          }
+        ],
+        "notes": [],
+        "events": [
+          {
+            "order": "SUB-204",
+            "account": "Studio-14",
+            "kind": "payment",
+            "ref": "P-701",
+            "at": "2026-12-27T10:02:00Z",
+            "value": 4900
+          },
+          {
+            "order": "SUB-204",
+            "account": "Studio-14",
+            "kind": "delivery",
+            "ref": "D-31",
+            "at": "2026-12-27T10:18:00Z",
+            "value": "Basic-access"
+          }
+        ]
+      }
+    },
+    {
+      "input": {
+        "schema": "varexis-fulfilment/1",
+        "order": "AGT-817",
+        "account": "Research-06",
+        "currency": "GBP",
+        "price": 48000,
+        "limit": 50000,
+        "expected": "Dataset-v3",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "events": [
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:01:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:04:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "delivery",
+            "ref": "D-41",
+            "at": "2026-12-27T10:10:00Z",
+            "value": "Dataset-v3"
+          }
+        ]
+      },
+      "output": {
+        "schema": "varexis-fulfilment-result/1",
+        "version": "1.0.0",
+        "decision_authority": "NONE",
+        "order": "AGT-817",
+        "account": "Research-06",
+        "expected": "Dataset-v3",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "status": "SUPPORTED_IN_SAMPLE",
+        "currency": "GBP",
+        "price": 48000,
+        "limit": 50000,
+        "gross": 48000,
+        "returned": 0,
+        "net": 48000,
+        "difference": 0,
+        "uniquePayments": 1,
+        "repeatedReferences": 1,
+        "conflicts": [],
+        "gaps": [],
+        "notes": [
+          {
+            "code": "REPEATED_REFERENCE",
+            "refs": []
+          }
+        ],
+        "events": [
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:01:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "delivery",
+            "ref": "D-41",
+            "at": "2026-12-27T10:10:00Z",
+            "value": "Dataset-v3"
+          }
+        ]
+      }
+    },
+    {
+      "input": {
+        "schema": "varexis-fulfilment/1",
+        "order": "AGT-817",
+        "account": "Research-06",
+        "currency": "GBP",
+        "price": 48000,
+        "limit": 50000,
+        "expected": "Dataset-v3",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "events": [
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:01:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "timeout",
+            "ref": "T-01",
+            "at": "2026-12-27T10:03:00Z",
+            "value": null
+          }
+        ]
+      },
+      "output": {
+        "schema": "varexis-fulfilment-result/1",
+        "version": "1.0.0",
+        "decision_authority": "NONE",
+        "order": "AGT-817",
+        "account": "Research-06",
+        "expected": "Dataset-v3",
+        "approved": "2026-12-27T10:00:00Z",
+        "due": "2026-12-27T10:15:00Z",
+        "asOf": "2026-12-27T11:00:00Z",
+        "status": "UNBOUND",
+        "currency": "GBP",
+        "price": 48000,
+        "limit": 50000,
+        "gross": 48000,
+        "returned": 0,
+        "net": 48000,
+        "difference": 0,
+        "uniquePayments": 1,
+        "repeatedReferences": 0,
+        "conflicts": [],
+        "gaps": [
+          {
+            "code": "DELIVERY_UNCONFIRMED",
+            "refs": []
+          },
+          {
+            "code": "TIMELY_RESULT_UNPROVEN",
+            "refs": []
+          }
+        ],
+        "notes": [
+          {
+            "code": "TIMEOUT_RECORDED",
+            "refs": [
+              "T-01"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "payment",
+            "ref": "P-801",
+            "at": "2026-12-27T10:01:00Z",
+            "value": 48000
+          },
+          {
+            "order": "AGT-817",
+            "account": "Research-06",
+            "kind": "timeout",
+            "ref": "T-01",
+            "at": "2026-12-27T10:03:00Z",
+            "value": null
+          }
+        ]
+      }
+    }
+  ]
+}

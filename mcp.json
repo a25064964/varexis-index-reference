@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "varexis-index": {
+      "type": "http",
+      "url": "https://varexis.tech/mcp"
+    },
+    "varexis-index-catalogue": {
+      "type": "http",
+      "url": "https://varexis.tech/mcp/catalogue"
+    },
+    "varexis-guidance-v1": {
+      "type": "http",
+      "url": "https://varexis.tech/mcp/guidance/v1"
+    }
+  }
+}
