@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.2 — 28 December 2026
+
+- Added a five-minute self-guided payment demonstration with revealable answers.
+- Compared existing conflicting-payment, repeated-notice and missing-delivery samples.
+- Added a Connect PURCHASE/SUPPORT exercise and a bounded review handover.
+
+Uses public examples only; no checker execution or combined Connect result is claimed.
+
 ## 0.2.1 — 28 December 2026
 
 - Added a concise purchase evidence checklist covering authority, order, payment, retries, delivery, refunds and recovery.

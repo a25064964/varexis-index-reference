@@ -1,12 +1,12 @@
 # VAREXIS-INDEX reference
 
-[Purchase evidence checklist](PURCHASE-CHECKLIST.md) · [Free worked example](notes/payment-confirmation-is-not-fulfilment.md) · [Connect your agent](MCP.md) · [Choose a checker](#choose-a-local-checker) · [What changed](CHANGELOG.md)
+[Five-minute demonstration](demonstrations/payment-and-connect.md) · [Purchase evidence checklist](PURCHASE-CHECKLIST.md) · [Free worked example](notes/payment-confirmation-is-not-fulfilment.md) · [Connect your agent](MCP.md) · [Choose a checker](#choose-a-local-checker) · [What changed](CHANGELOG.md)
 
 Source-linked evidence for IT teams and authorised agents. Start with free published evidence; inspect scope and limitations before selecting a separately licensed local checker.
 
 ## Choose a starting path
 
-**IT teams:** use the [one-page purchase checklist](PURCHASE-CHECKLIST.md), [inspect a free worked example](notes/payment-confirmation-is-not-fulfilment.md), compare it with the [published sample](examples/payment-fulfilment.json), then read [Connect compatibility](CONNECT.md). No purchase is required for this manual inspection.
+**IT teams:** [start the five-minute demonstration](demonstrations/payment-and-connect.md), use the [one-page purchase checklist](PURCHASE-CHECKLIST.md), [inspect a free worked example](notes/payment-confirmation-is-not-fulfilment.md), compare it with the [published sample](examples/payment-fulfilment.json), then read [Connect compatibility](CONNECT.md). No purchase is required for this manual inspection.
 
 **Agents:** read the [task map](task-map.json), select the relevant existing guide, and follow [MCP setup](MCP.md). Obtain exact tool arguments from the linked canonical guide manifest; do not infer them from a page URL or substitute endpoints.
 

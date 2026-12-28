@@ -14,6 +14,8 @@ Support reports cannot establish a payment link. Matching filenames alone do not
 
 ## Free sample review
 
+Try the [five-minute payment and Connect demonstration](demonstrations/payment-and-connect.md): inspect three public scenarios and practise separating purchase from supporting evidence.
+
 Start with the [purchase evidence checklist](PURCHASE-CHECKLIST.md) to organise the records and unresolved questions.
 
 Open [the public synthetic examples](examples/payment-fulfilment.json) locally in a text editor. Follow [the payment walkthrough](notes/payment-confirmation-is-not-fulfilment.md) to distinguish a repeated notice, two declared payment references and missing delivery evidence. This is a manual inspection of published inputs and outputs; it does not run a paid checker or create a Connect export.

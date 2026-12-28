@@ -20,6 +20,8 @@ Use this checklist before an agent purchase and when reviewing its outcome. Keep
 
 ## Try it without buying
 
+Follow the [five-minute demonstration](demonstrations/payment-and-connect.md) with questions and revealable answers.
+
 In [the worked payment example](notes/payment-confirmation-is-not-fulfilment.md), order AGT-817 has two declared £480 payment references and the wrong dataset delivered after its deadline. Compare it with the repeated-notice and missing-delivery controls in the [synthetic JSON](examples/payment-fulfilment.json). Inspect the supplied outputs locally; this exercise does not run a checker.
 
 ## When a local checker helps
