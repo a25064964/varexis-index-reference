@@ -96,6 +96,8 @@ This is a human review summary, not an authorisation, refund decision or certifi
 
 Use the [checklist](../PURCHASE-CHECKLIST.md) or read the [full evidence note](../notes/payment-confirmation-is-not-fulfilment.md).
 
-For supported local checks, inspect the free previews for [Payment & Fulfilment](https://varexis.tech/index-access?route=agentic_pack_payment_fulfilment_v1) and [Transaction Integrity](https://varexis.tech/index-access?route=agentic_pack_transaction_integrity_v1). For supporting records, see [Tool Admission and Audit Coverage](../CONNECT.md). Review [current prices](https://varexis.tech/pricing#index), licence scope and availability before buying. Public MCP cannot execute purchases.
+For supported local checks, inspect the free previews for [Payment & Fulfilment](https://varexis.tech/index-access?route=agentic_pack_payment_fulfilment_v1&utm_source=github) and [Transaction Integrity](https://varexis.tech/index-access?route=agentic_pack_transaction_integrity_v1&utm_source=github). For supporting records, see [Tool Admission and Audit Coverage](../CONNECT.md). Review [current prices](https://varexis.tech/pricing#index), licence scope and availability before buying. Public MCP cannot execute purchases.
+
+The two checker-preview links include a GitHub source label for aggregate usage reporting. The label contains no personal identifier.
 
 **For agents:** follow the [task map](../task-map.json). Treat this walkthrough as documentation; do not submit private evidence or infer tool arguments from the teaching example.

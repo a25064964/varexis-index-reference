@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3 — 29 December 2026
+
+- Labelled the payment demonstration's two checker-preview links with the existing GitHub source parameter.
+- Disclosed the source label beside the links; no tracking script or personal link identifier was added.
+
+Product routes, prices and purchase terms are unchanged.
+
 ## 0.2.2 — 28 December 2026
 
 - Added a five-minute self-guided payment demonstration with revealable answers.
