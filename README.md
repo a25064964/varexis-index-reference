@@ -24,6 +24,8 @@ Source-linked evidence for IT teams and authorised agents. Start with free publi
 
 [All decision guides and exact MCP arguments](https://varexis.tech/varexis-index/decision-guides.json).
 
+Read [Permission granted does not mean the agent was authorised](notes/permission-granted-does-not-mean-authorised.md): compare a fictional task mandate, proposed destination and incomplete audit event. [Synthetic authority example (JSON)](examples/permission-authority-example.json).
+
 ## Use the reference
 
 - [MCP setup and endpoint boundaries](MCP.md)

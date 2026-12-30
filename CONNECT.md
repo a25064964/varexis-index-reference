@@ -20,6 +20,8 @@ Start with the [purchase evidence checklist](PURCHASE-CHECKLIST.md) to organise 
 
 Open [the public synthetic examples](examples/payment-fulfilment.json) locally in a text editor. Follow [the payment walkthrough](notes/payment-confirmation-is-not-fulfilment.md) to distinguish a repeated notice, two declared payment references and missing delivery evidence. This is a manual inspection of published inputs and outputs; it does not run a paid checker or create a Connect export.
 
+For supporting evidence, read [Permission granted does not mean the agent was authorised](notes/permission-granted-does-not-mean-authorised.md) and inspect its [synthetic JSON](examples/permission-authority-example.json). It explains the distinct Tool Admission and Audit Coverage questions without claiming a checker run or Connect export.
+
 ## Local Connect export after licensed delivery
 
 1. Retain the original purchased ZIP and verify its hash against the authenticated delivery result. Keep the purchase key private.

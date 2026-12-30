@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.4 — 30 December 2026
+
+- Added an authority-versus-permission article and synthetic JSON teaching example.
+- Linked Tool Admission, Audit Coverage and their Connect SUPPORT roles.
+- Added navigation from the README, Connect guide and agent task map.
+
+Documentation only; no checker execution, new operational schema or Connect export is claimed.
+
 ## 0.2.3 — 29 December 2026
 
 - Labelled the payment demonstration's two checker-preview links with the existing GitHub source parameter.

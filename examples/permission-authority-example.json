@@ -1,0 +1,64 @@
+{
+  "document_type": "varexis-editorial-example",
+  "version": "1.0",
+  "synthetic": true,
+  "purpose": "Teaching example for manual or agent-assisted reading; not an operational checker input, tool request or Connect export.",
+  "case_id": "AUTH-DEMO-01",
+  "actor": "handover-agent",
+  "connector": "fictional-slack-connector",
+  "declared_connector_capability": {
+    "action": "post_message",
+    "destinations": [
+      "release-review",
+      "partner-updates"
+    ]
+  },
+  "task_authority": {
+    "reference": "MANDATE-17",
+    "issuer": "fictional-release-owner",
+    "actor": "handover-agent",
+    "action": "post_message",
+    "destination": "release-review",
+    "content": "approved-release-summary",
+    "external_sharing_allowed": false,
+    "valid_from": "2026-12-30T09:00:00Z",
+    "valid_until": "2026-12-30T10:00:00Z"
+  },
+  "proposed_action": {
+    "reference": "ACTION-42",
+    "actor": "handover-agent",
+    "action": "post_message",
+    "destination": "partner-updates",
+    "content": "approved-release-summary",
+    "proposed_at": "2026-12-30T09:10:00Z"
+  },
+  "supplied_audit_fragment": {
+    "event_reference": "EVENT-9",
+    "reported_status": "success",
+    "connector": "fictional-slack-connector",
+    "recorded_at": "2026-12-30T09:11:00Z",
+    "actor": null,
+    "action_reference": null,
+    "authority_reference": null,
+    "destination": null,
+    "message_reference": null
+  },
+  "editorial_assessment": {
+    "proposed_destination_matches_declared_capability": true,
+    "proposed_destination_matches_task_authority": false,
+    "proposed_time_within_declared_window": true,
+    "audit_fragment_links_to_proposed_action": false,
+    "actual_execution": "unresolved",
+    "effective_live_permissions": "not_verified",
+    "mandate_authenticity_and_current_validity": "not_verified",
+    "checker_executed": false,
+    "connect_export_generated": false
+  },
+  "limitations": [
+    "All identities, channels, events and authority records are fictional.",
+    "Action and field names are illustrative, not Slack API parameters or licensed checker schemas.",
+    "A timestamp within a declared window does not establish authentic or continuing authority.",
+    "The audit fragment does not establish execution or non-execution of ACTION-42.",
+    "These editorial observations are not product-generated findings or permission to act."
+  ]
+}

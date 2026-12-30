@@ -1,6 +1,6 @@
 {
   "schema": "varexis-reference-task-map/1",
-  "updated_on": "2026-12-28",
+  "updated_on": "2026-12-30",
   "purpose": "Navigation to existing published guides and public examples; not a tool contract, coverage expansion or suitability verdict.",
   "repository": "https://github.com/a25064964/varexis-index-reference",
   "mcp_setup": "MCP.md",
@@ -10,7 +10,9 @@
       "question": "Does the requested tool action fit the declared authority?",
       "guide_id": "agent-authority-tool-trust",
       "guide_url": "https://varexis.tech/index-guides/agent-authority-tool-trust",
-      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json"
+      "arguments_source": "https://varexis.tech/varexis-index/decision-guides.json",
+      "reference_article": "notes/permission-granted-does-not-mean-authorised.md",
+      "sample": "examples/permission-authority-example.json"
     },
     {
       "id": "payment-and-fulfilment",
