@@ -2,6 +2,8 @@
 
 **VAREXIS Agent Assurance Notes · 02 · Published example · 30 December 2026**
 
+[Read on VAREXIS](https://varexis.tech/assurance-notes/permission-granted-does-not-mean-authorised) · [Inspect the synthetic JSON](../examples/permission-authority-example.json) · [Agent authority guide](https://varexis.tech/index-guides/agent-authority-tool-trust)
+
 An agent has a working connector. The connector can post a message. A log records “success”. Was the agent authorised to send that message to that destination?
 
 Those facts alone do not answer the question. Technical access describes what a connection permits. Task authority describes what the agent is allowed to do for a particular purpose. Evidence of execution describes what happened. A review needs to keep all three distinct.

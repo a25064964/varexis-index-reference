@@ -1,6 +1,6 @@
 # VAREXIS-INDEX reference
 
-[Five-minute demonstration](demonstrations/payment-and-connect.md) · [Purchase evidence checklist](PURCHASE-CHECKLIST.md) · [Free worked example](notes/payment-confirmation-is-not-fulfilment.md) · [Connect your agent](MCP.md) · [Choose a checker](#choose-a-local-checker) · [What changed](CHANGELOG.md)
+[Five-minute demonstration](demonstrations/payment-and-connect.md) · [Purchase evidence checklist](PURCHASE-CHECKLIST.md) · [Payment example](notes/payment-confirmation-is-not-fulfilment.md) · [Authority example](notes/permission-granted-does-not-mean-authorised.md) · [Connect your agent](MCP.md) · [Choose a checker](#choose-a-local-checker) · [What changed](CHANGELOG.md)
 
 Source-linked evidence for IT teams and authorised agents. Start with free published evidence; inspect scope and limitations before selecting a separately licensed local checker.
 
@@ -31,7 +31,9 @@ Read [Permission granted does not mean the agent was authorised](notes/permissio
 - [MCP setup and endpoint boundaries](MCP.md)
 - [Connect compatibility and local walkthrough](CONNECT.md)
 - [Payment confirmation is not fulfilment](notes/payment-confirmation-is-not-fulfilment.md)
-- [Public synthetic sample](examples/payment-fulfilment.json)
+- [Permission granted does not mean the agent was authorised](notes/permission-granted-does-not-mean-authorised.md)
+- [Synthetic payment sample](examples/payment-fulfilment.json)
+- [Synthetic authority sample](examples/permission-authority-example.json)
 - [Version history](CHANGELOG.md)
 - [Security reporting](SECURITY.md)
 
